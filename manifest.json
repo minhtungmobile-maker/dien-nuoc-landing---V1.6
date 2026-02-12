@@ -1,0 +1,7 @@
+﻿{
+  "name": "VMGS Điện Nước",
+  "short_name": "VMGS",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0066ff"
